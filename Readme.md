@@ -18,4 +18,4 @@ Login:
 - admin / admin
 
 ## DockerHub
-https://hub.docker.com/r/rasyiid/grafana-dockers
+https://hub.docker.com/r/zurgigas/grafana-dockers
