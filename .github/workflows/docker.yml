@@ -20,7 +20,7 @@ jobs:
           password: ${{ secrets.DOCKER_PASSWORD }}
 
       - name: Build image
-        run: docker build -t rasyiid/grafana-docker:latest .
+        run: docker build -t zurgigas/grafana-docker:latest .
 
       - name: Push image
-        run: docker push rasyiid/grafana-docker:latest
+        run: docker push zurgigas/grafana-docker:latest
