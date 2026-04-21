@@ -1,14 +1,14 @@
 # Grafana Docker Setup
 
 ## Overview
-This project runs Grafana using Docker.
+Automated Grafana Docker Image Build with CI/CD
 
 ## Run
 
 ```bash
 docker run -d -p 3000:3000 \
   -e GF_SECURITY_ADMIN_PASSWORD=admin \
-  rasyiid/grafana-docker:1.0
+  zurgigas/grafana-docker:1.0
 ```
 
 ## Access
